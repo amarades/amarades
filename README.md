@@ -1,125 +1,101 @@
 # Hi, I'm Amar Ayoob 👋
-
-🚀 Software Engineer | Full-Stack Developer | AI & Backend Systems
-
-I build software that solves real-world problems through scalable backend systems, intelligent automation, and modern web technologies. My interests span Software Engineering, AI/ML, Distributed Systems, and innovative problem-solving.
-
-Currently focused on designing production-ready applications using Python, TypeScript, React, FastAPI, PostgreSQL, and AI technologies.
-
+ 
+🚀 AI/ML Engineer | LLM Applications | Computer Vision | Backend
+ 
+I build AI-powered applications with Python and FastAPI, from computer vision systems to LLM-based research tools.
+ 
+Currently an **AI Intern at AkumenByQ**, developing RAG-based and agentic AI applications.
+ 
 ---
-
+ 
 ## 🧠 About Me
-
-🎓 B.Tech Computer Science & Engineering Graduate
-
-💻 Building full-stack applications, secure backend systems, and AI-powered platforms
-
-🔐 Interested in Authentication, Authorization, System Design, and Scalable Architectures
-
-🤖 Exploring AI/ML, Computer Vision, and Intelligent Decision-Making Systems
-
-🌱 Strong believer in learning through building, experimentation, and continuous improvement
-
-🎯 Goal: Contribute to high-impact engineering teams solving meaningful problems at scale
-
+ 
+🎓 B.Tech in Computer Science & Engineering, KTU (2022 – 2026)
+ 
+💼 AI Intern at AkumenByQ (Sept 2026 – Present)
+ 
+🤖 Working with LLMs, RAG, agentic workflows, computer vision and NLP
+ 
+🌱 I learn by building and experimenting
+ 
+🎯 Goal: build useful AI systems as part of a strong engineering team
+ 
 ---
-
+ 
 ## 🛠 Technical Skills
-
+ 
 ### Languages
-`🐍 Python` • `📘 TypeScript` • `✨ JavaScript` • `☕ Java` • `⚙️ C`
-
-### Frontend
-`⚛️ React` • `📘 TypeScript` • `🎨 HTML` • `🖼️ CSS`
-
-### Backend
-`⚡ FastAPI` • `🔌 REST APIs` • `🔑 JWT` • `👥 RBAC` • `🔗 WebSockets` • `🏗️ Microservices`
-
-### Databases
-`🗄️ PostgreSQL` • `📊 SQL` • `🔐 SQLAlchemy ORM`
-
-### AI / ML
-`🤖 TensorFlow` • `✨ Gemini API` • `🎯 MediaPipe` • `📚 ML` • `🧠 Deep Learning`
-
-### Tools & Platforms
-`🔧 Git` • `🐙 GitHub` • `🐳 Docker` • `🐧 Linux` • `📡 WebRTC`
-
-### Computer Science
-`📊 DSA` • `🏗️ OOP` • `🗄️ DBMS` • `⚙️ OS` • `🌐 Networks` • `🏛️ System Design`
-
+`🐍 Python` • `📊 SQL`
+ 
+### ML & Deep Learning
+`Scikit-learn` • `TensorFlow` • `Keras` • `PyTorch` • `Model Evaluation`
+ 
+### Computer Vision
+`OpenCV` • `MediaPipe` • `YuNet` • `Face Recognition` • `Object Detection & Tracking`
+ 
+### NLP & GenAI
+`Transformers` • `LLMs` • `Prompt Engineering` • `RAG` • `LangChain` • `LangGraph` • `FAISS` • `Chroma`
+ 
+### Backend & Deployment
+`⚡ FastAPI` • `REST APIs` • `PostgreSQL` • `SQLAlchemy` • `JWT` • `🐳 Docker`
+ 
+### Tools
+`Git` • `Jupyter` • `Google Colab` • `NumPy` • `Pandas`
+ 
 ---
-
+ 
 ## 🚀 Featured Projects
-
-### 🔹 HoloCollab EduMeet
-**AI-powered collaborative learning platform**
-
-Built with: React • FastAPI • PostgreSQL • WebRTC • Gemini API • MediaPipe
-
-- 🔄 Real-time collaboration and communication
-- 🤖 AI learning assistant
-- 🎙️ Speech-to-notes generation
-- 🖐️ Gesture-based interaction
-- 🔐 JWT Authentication & RBAC
-
+ 
+### 🔹 [IntelLens](https://github.com/amarades/IntelLens)
+**AI-powered company research assistant**
+ 
+Built with: FastAPI • React • Tailwind • OpenRouter • Serper.dev • Pydantic
+ 
+- 🕷️ Custom robots.txt-compliant website crawler
+- 🤖 Company profiles, tech-stack analysis and strategic insights
+- 🔎 Automated competitor discovery
+- 📄 Live progress, PDF reports, Q&A chat and Discord sharing
+ 
 ---
-
-### 🔹 AgroFlow AI
-**Intelligent agricultural supply-chain optimization**
-
-Farmers lose 20–30% of income due to inefficient distribution. AgroFlow AI connects farmers directly with buyers using intelligent matching.
-
-**Analysis Engine:**
-- 📈 Market demand analysis
-- 💰 Real-time crop pricing
-- 📍 Geographic optimization
-- 🚚 Transportation cost calculation
-- ⚠️ Spoilage risk assessment
-
-**Future Integrations:**
-- 📡 Real-time mandi price APIs
-- 🗺️ Google Maps logistics
-- 🔮 Demand forecasting models
-
+ 
+### 🔹 [FaceMark](https://github.com/amarades/FaceMark)
+**Face recognition attendance system**
+ 
+Built with: Python • FastAPI • YuNet • KNN • HOG + LBP
+ 
+- 🎯 99.22% validation accuracy on 9,000+ samples across 18 identities
+- 📸 Registration, sample capture, training and live webcam check-in
+- 📊 Attendance reports with Excel export
+ 
 ---
-
-### 🔹 RBAC Authorization System
-**Production-ready backend authorization framework**
-
-- 🔑 JWT Authentication
-- 👥 Role-Based Access Control
-- 🛡️ Protected API endpoints
-- 🗄️ PostgreSQL + SQLAlchemy ORM
-- 🔐 Secure credential management
-
+ 
+### 🔹 [HoloCollab EduMeet](https://github.com/amarades/HoloCollabEdumeet)
+**AR collaborative learning platform**
+ 
+Built with: FastAPI • PostgreSQL • WebRTC • Gemini API • MediaPipe
+ 
+- 🔄 Real-time multi-user video conferencing
+- 🖐️ 3D model interaction with hand gestures
+- 🤖 AI-assisted learning
+- 🔐 JWT authentication
+ 
 ---
-
-### 🔹 AquaTrace
-**IoT-based water quality monitoring system**
-
-- 📡 Real-time sensor monitoring
-- ✅ Data validation & anomaly detection
-- 📊 Analytics dashboard
-- 🌍 Environmental monitoring workflows
-
----
-
+ 
 ## 📈 Current Focus
-
-🏗️ Backend Engineering  •  🤖 AI-Powered Applications  •  🏛️ System Design  •  🌐 Distributed Systems  •  👁️ Computer Vision  •  🌟 Open Source
-
+ 
+🧠 RAG  •  🤖 Agentic AI  •  👁️ Computer Vision  •  ⚙️ AI Backends
+ 
 ---
-
+ 
 ## 📫 Connect With Me
-
-💼 **Open to:** Software Engineering • Backend Development • AI/ML • Research Opportunities
-
-📧 **Email:** [amarayobkhan@gmail.com](mailto:amarayobkhan@gmail.com)
-
+ 
+💼 **Open to:** AI/ML Engineering • GenAI • Computer Vision • Backend roles
+ 
+📧 **Email:** [amarayoobkhan@gmail.com](mailto:amarayoobkhan@gmail.com)
+ 
 🔗 **LinkedIn:** [linkedin.com/in/amar-ayoob-ba67ab24b](https://linkedin.com/in/amar-ayoob-ba67ab24b)
-
-🌐 **Portfolio:** Available through GitHub repositories
-
+ 
 ---
-
+ 
 > "Build solutions that create value. Build systems that scale. Build products that matter."
+ 
